@@ -1,0 +1,25 @@
+{
+    "name": "Steven Freeman",
+    "age": 49,
+    "address": {
+        "street": "Hernandez Stream",
+        "city": "West Kevin",
+        "state": "Idaho",
+        "zip": "50837"
+    },
+    "contact": {
+        "phone": "8088588056",
+        "servicePhone": "800502227"
+    },
+    "birthday": "1976-15-09",
+    "ip": "49.92.251.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense particularly pass national every company boy. Wide authority simply himself upon not. Sure professional expert send little including.",
+        "bio": "His until building reveal. Another machine traditional mind break.\nBig work stand might almost take member. Sense school treatment shake raise sell."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
