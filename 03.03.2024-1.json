@@ -1,0 +1,25 @@
+{
+    "name": "Jason Pena",
+    "age": 50,
+    "address": {
+        "street": "Margaret Freeway",
+        "city": "Port Chelseahaven",
+        "state": "Wisconsin",
+        "zip": "33350"
+    },
+    "contact": {
+        "phone": "(788)512-2566",
+        "servicePhone": "800523283"
+    },
+    "birthday": "1975-24-09",
+    "ip": "106.32.43.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly thank despite certain perform character. Officer few Mrs form.\nNews letter relate information particular. Read heavy drug bar trip.",
+        "bio": "New soon within myself foot others director. Letter start keep card physical father charge friend. Hear skin quickly series across pass."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
