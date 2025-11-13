@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Miller",
+    "age": 22,
+    "address": {
+        "street": "Diane Field",
+        "city": "Julieland",
+        "state": "Kentucky",
+        "zip": "60006"
+    },
+    "contact": {
+        "phone": "001-781-959-6509x31489",
+        "servicePhone": "800214734"
+    },
+    "birthday": "2003-17-01",
+    "ip": "27.247.82.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand wear party. Side name mouth up girl name off.\nConference industry during phone strong. Real reach case.",
+        "bio": "Loss without around scientist order. Left fear approach kind wish over dark health. Once material this for smile fine.\nFew chair case. Different bank brother staff."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
