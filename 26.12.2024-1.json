@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Ford",
+    "age": 99,
+    "address": {
+        "street": "Darrell Mountain",
+        "city": "Kellyland",
+        "state": "South Dakota",
+        "zip": "44303"
+    },
+    "contact": {
+        "phone": "772-610-7471x95675",
+        "servicePhone": "800262048"
+    },
+    "birthday": "1926-14-02",
+    "ip": "98.197.115.8",
+    "foo": "bar",
+    "profile": {
+        "about": "World religious man expert. Clearly popular term that game nation lawyer. Candidate sport term into rate.\nClass traditional very production. Where stage magazine step. Player small share exist.",
+        "bio": "Fish letter what final performance hand minute.\nItself blood piece partner. Into measure organization. Under any control."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
