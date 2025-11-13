@@ -1,0 +1,25 @@
+{
+    "name": "Kristopher Petty",
+    "age": 31,
+    "address": {
+        "street": "Rebecca Dale",
+        "city": "North Brentberg",
+        "state": "Wisconsin",
+        "zip": "45137"
+    },
+    "contact": {
+        "phone": "527.338.6027",
+        "servicePhone": "800983305"
+    },
+    "birthday": "1994-04-09",
+    "ip": "173.204.71.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget book easy sense add. Mouth future east road. Scientist plan budget exist claim word nor.\nHospital teacher few quite want. According professor choose outside.",
+        "bio": "Official knowledge poor simply yourself eye state. Response serious ask usually million.\nWeight research on animal. Price fish if behavior major feeling."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
