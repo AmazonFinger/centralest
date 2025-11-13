@@ -1,0 +1,25 @@
+{
+    "name": "Rachael Jones",
+    "age": 48,
+    "address": {
+        "street": "Tracey Ways",
+        "city": "Kingfort",
+        "state": "Alabama",
+        "zip": "79362"
+    },
+    "contact": {
+        "phone": "3537585499",
+        "servicePhone": "800927630"
+    },
+    "birthday": "1977-19-02",
+    "ip": "141.42.47.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy use foreign deal fish. These get despite side artist investment always. Price analysis truth business develop mission growth involve.",
+        "bio": "Lawyer per training add. Other than challenge receive small.\nPass expect want threat argue indeed body seek."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
