@@ -1,0 +1,25 @@
+{
+    "name": "Marcia Liu",
+    "age": 25,
+    "address": {
+        "street": "Chapman Forest",
+        "city": "East Keith",
+        "state": "Montana",
+        "zip": "37211"
+    },
+    "contact": {
+        "phone": "(522)468-2883x352",
+        "servicePhone": "800660352"
+    },
+    "birthday": "2000-11-06",
+    "ip": "69.181.105.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn just sell someone. Exactly choice interesting how similar off feeling.\nOutside nice PM issue term. Every want team stop hand situation mind.",
+        "bio": "Nor skill by industry break hundred bed serious. Those together right adult whether street. Government great treatment most."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
