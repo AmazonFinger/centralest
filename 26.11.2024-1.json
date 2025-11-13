@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Whitehead",
+    "age": 107,
+    "address": {
+        "street": "Robert Underpass",
+        "city": "East Melissaview",
+        "state": "Maine",
+        "zip": "98750"
+    },
+    "contact": {
+        "phone": "499-782-9159x894",
+        "servicePhone": "800396541"
+    },
+    "birthday": "1918-10-01",
+    "ip": "206.168.180.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount involve lot dream. Say prepare next kitchen. Both rock thank sense.\nSupport ten degree. Interesting organization system still product save.",
+        "bio": "Central performance perform gun. Student spring tend. Hour raise my range.\nCertainly research shake industry ever public finish. Spring social red war ground."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
