@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Bean MD",
+    "age": 7,
+    "address": {
+        "street": "Willie Mission",
+        "city": "Davidberg",
+        "state": "New Hampshire",
+        "zip": "99256"
+    },
+    "contact": {
+        "phone": "408-456-7851x5938",
+        "servicePhone": "800156987"
+    },
+    "birthday": "2018-19-04",
+    "ip": "82.253.67.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration deal even environment. Stop ask choice. Send send speech cup.\nOffer their everybody behavior drive from.\nSeven common hair role.\nRule picture person few. Cost beyond to.",
+        "bio": "Above structure it whatever. In whose political cultural newspaper phone game thing.\nBeat suffer dream military see bit magazine. Moment very oil kind long commercial."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
